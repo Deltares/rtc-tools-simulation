@@ -1,6 +1,6 @@
 # rtc-tools-simulation
 
-This is rtc-tools-simulation, a toolbox for simulation model building for [rtc-tools](https://gitlab.com/deltares/rtc-tools).
+This is rtc-tools-simulation, a toolbox for simulation model building for [rtc-tools](https://github.com/Deltares/rtc-tools).
 
 ## Install
 
@@ -26,4 +26,4 @@ The built HTML pages will be in `docs/build/html/`.
 
 ## Developer guidelines
 
-Instructions for setting up a development environment with uv and running the tests can be found [here](https://gitlab.com/rtc-tools-project/rtc-tools-simulation/-/blob/main/CONTRIBUTING.md)
+Instructions for setting up a development environment with uv and running the tests can be found [here](https://github.com/Deltares/rtc-tools-simulation/blob/main/CONTRIBUTING.md)
